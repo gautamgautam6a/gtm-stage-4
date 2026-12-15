@@ -1,0 +1,10 @@
+*.db
+*.db-*
+.env
+__pycache__/
+*.pyc
+
+.env.*
+*.dpapi
+scoring.original.py
+.venv/
